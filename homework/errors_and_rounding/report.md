@@ -51,3 +51,15 @@ Python использует банковское округление (к чет
 **Задание 15.**
 `float` накапливает ошибку. `Decimal` и целочисленная арифметика в копейках дают точный результат, поэтому в финансах `float` не используют.
 
+## Скриншоты
+
+![console_01](screens/console_01.png)
+
+![console_02](screens/console_02.png)
+
+![console_03](screens/console_03.png)
+
+![console_04](screens/console_04.png)
+
+![plot_01](screens/plot_01.png)
+
