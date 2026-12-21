@@ -52,10 +52,10 @@ def capture(*args, **kwargs):
     global n
     for number in plt.get_fignums():
         n += 1
-        plt.figure(number).savefig(p / (\\"plot_%02d.png\\" % n), dpi=150, bbox_inches=\\"tight\\")
-    plt.close(\\"all\\")
+        plt.figure(number).savefig(p / ("plot_%02d.png" % n), dpi=150, bbox_inches="tight")
+    plt.close("all")
 plt.show = capture
-runpy.run_path(sys.argv[2], run_name=\\"__main__\\")
+runpy.run_path(sys.argv[2], run_name="__main__")
 """
     p = subprocess.run([sys.executable, "-c", wrapper, str(screen_dir), str(script_path)], cwd=work, env=env,
                        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
@@ -88,7 +88,7 @@ runpy.run_path(sys.argv[2], run_name=\\"__main__\\")
         im = Image.new("RGB", (1500, max(180, 110 + 27 * len(lines))), "#171a21")
         draw = ImageDraw.Draw(im)
         try:
-            font = ImageFont.truetype("DejaVuSansMono.ttf", 17)
+            font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf", 17)
         except OSError:
             font = ImageFont.load_default()
         draw.text((25, 20), f"{folder} | python report.py | captured output", font=font, fill="white")
