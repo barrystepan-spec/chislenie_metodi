@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="295" viewBox="0 0 1600 295">
+<rect width="1600" height="295" rx="16" fill="#171a21"/>
+<rect x="0" y="0" width="1600" height="54" rx="16" fill="#292e39"/>
+<circle cx="28" cy="27" r="8" fill="#ed6a5e"/><circle cx="54" cy="27" r="8" fill="#f4bf4f"/><circle cx="80" cy="27" r="8" fill="#61c554"/>
+<text x="115" y="34" fill="#d7dce5" font-family="Arial,sans-serif" font-size="18">Python console — chislenie_metodi / errors_and_rounding</text>
+<text x="42" y="91" fill="#7fc5ff" font-family="monospace" font-size="20">&gt; python report.py</text>
+<text x="42" y="127" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Задача 2. Сравнение ошибок</text>
+<text x="42" y="157" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Объект     | Δx       | δx (%)</text>
+<text x="42" y="187" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">-----------------------------------</text>
+<text x="42" y="217" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Мост       | 3        | 0.24</text>
+<text x="42" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Болт       | 0.3000000000000007 | 3.00</text>
+<text x="42" y="277" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Вывод: относительная ошибка болта выше (3%), у моста — 0.24%.</text>
+<text x="42" y="273" fill="#80c58c" font-family="monospace" font-size="15">Process finished with exit code 0</text>
+</svg>
