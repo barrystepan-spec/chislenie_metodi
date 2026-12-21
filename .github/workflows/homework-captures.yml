@@ -29,3 +29,5 @@ jobs:
             git commit -m "Add captured execution output for all homework"
             git push
           fi
+
+# Re-run after fixing the homework runner.
