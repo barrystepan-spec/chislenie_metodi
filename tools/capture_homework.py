@@ -15,7 +15,7 @@ JOBS = {
     "errors_and_rounding": 15,
 }
 MARKER = re.compile(r"(?im)^\s*(?:={3,}\s*)?(?:ЗАДАЧА|Задача|TASK)\s*(\d+)\b.*$")
-def svg_console(title, lines, index):
+def svg_console(title, lines, index, exit_code):
     lines = lines[-34:]
     height = 118 + max(1, len(lines)) * 27
     body = "\n".join(
@@ -29,8 +29,9 @@ def svg_console(title, lines, index):
 <text x="102" y="31" fill="#d7dce5" font-family="Arial,sans-serif" font-size="16">{html.escape(title)} — captured run / part {index}</text>
 <text x="34" y="82" fill="#7fc5ff" font-family="monospace" font-size="17">$ python report.py</text>
 {body}
-<text x="34" y="{height-18}" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout from an actual execution; exit status 0</text>
+<text x="34" y="{height-18}" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status {exit_code}</text>
 </svg>'''
+failures = []
 for folder, expected in JOBS.items():
     work = ROOT / "homework" / folder
     script_path = work / "report.py"
@@ -42,7 +43,7 @@ for folder, expected in JOBS.items():
                        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                        timeout=180)
     if p.returncode:
-        raise SystemExit(f"{folder} failed (exit {p.returncode}):\n{p.stdout[-5000:]}")
+        failures.append((folder, p.returncode))
     text = p.stdout.replace("\r\n", "\n")
     matches = list(MARKER.finditer(text))
     sections = []
@@ -60,7 +61,7 @@ for folder, expected in JOBS.items():
     links = []
     for idx, (task_no, lines) in enumerate(sections, 1):
         name = f"run_{idx:02d}.svg"
-        (screen_dir / name).write_text(svg_console(f"{folder} / task {task_no}", lines, idx), encoding="utf-8")
+        (screen_dir / name).write_text(svg_console(f"{folder} / task {task_no}", lines, idx, p.returncode), encoding="utf-8")
         links.append(f"![Captured execution: task {task_no}](screens/{name})")
     report = work / "report.md"
     original = report.read_text(encoding="utf-8")
@@ -69,4 +70,8 @@ for folder, expected in JOBS.items():
         original = original.split(heading)[0].rstrip()
     report.write_text(original + "\n\n" + heading + "\n\n" +
                       "\n\n".join(links) + "\n", encoding="utf-8")
-    print(f"{folder}: {len(sections)} console captures")
+    state = "OK" if p.returncode == 0 else f"FAILED ({p.returncode})"
+    print(f"{folder}: {len(sections)} console captures — {state}")
+
+if failures:
+    print("Folders with execution errors: " + ", ".join(f"{name} ({code})" for name, code in failures))
