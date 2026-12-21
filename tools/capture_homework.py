@@ -1,5 +1,6 @@
 from pathlib import Path
-import re, subprocess, sys, html, os
+import re, subprocess, sys, html, os, json
+from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 JOBS = {
@@ -39,7 +40,24 @@ for folder, expected in JOBS.items():
         raise SystemExit(f"Missing {script_path}")
     env = os.environ.copy()
     env["MPLBACKEND"] = "Agg"
-    p = subprocess.run([sys.executable, str(script_path)], cwd=work, env=env,
+    screen_dir = work / "screens"
+    screen_dir.mkdir(exist_ok=True)
+    # Save each actual matplotlib figure when report.py calls show().
+    wrapper = """import runpy, sys
+import matplotlib.pyplot as plt
+from pathlib import Path
+p = Path(sys.argv[1])
+n = 0
+def capture(*args, **kwargs):
+    global n
+    for number in plt.get_fignums():
+        n += 1
+        plt.figure(number).savefig(p / (\\"plot_%02d.png\\" % n), dpi=150, bbox_inches=\\"tight\\")
+    plt.close(\\"all\\")
+plt.show = capture
+runpy.run_path(sys.argv[2], run_name=\\"__main__\\")
+"""
+    p = subprocess.run([sys.executable, "-c", wrapper, str(screen_dir), str(script_path)], cwd=work, env=env,
                        text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
                        timeout=180)
     if p.returncode:
@@ -63,6 +81,20 @@ for folder, expected in JOBS.items():
         name = f"run_{idx:02d}.svg"
         (screen_dir / name).write_text(svg_console(f"{folder} / task {task_no}", lines, idx, p.returncode), encoding="utf-8")
         links.append(f"![Captured execution: task {task_no}](screens/{name})")
+    # Replace existing console PNGs with images of actual captured output.
+    console_files = sorted(screen_dir.glob("console_*.png"))
+    for idx, target in enumerate(console_files):
+        lines = sections[min(idx, len(sections)-1)][1][-34:]
+        im = Image.new("RGB", (1500, max(180, 110 + 27 * len(lines))), "#171a21")
+        draw = ImageDraw.Draw(im)
+        try:
+            font = ImageFont.truetype("DejaVuSansMono.ttf", 17)
+        except OSError:
+            font = ImageFont.load_default()
+        draw.text((25, 20), f"{folder} | python report.py | captured output", font=font, fill="white")
+        for n, line in enumerate(lines):
+            draw.text((25, 65 + n * 27), line[:150], font=font, fill="white")
+        im.save(target)
     report = work / "report.md"
     original = report.read_text(encoding="utf-8")
     heading = "## Скриншоты реального запуска"
