@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="631" viewBox="0 0 1500 631">
+<rect width="1500" height="631" rx="14" fill="#171a21"/>
+<rect width="1500" height="48" rx="14" fill="#292e39"/>
+<circle cx="25" cy="24" r="7" fill="#ed6a5e"/><circle cx="49" cy="24" r="7" fill="#f4bf4f"/><circle cx="73" cy="24" r="7" fill="#61c554"/>
+<text x="102" y="31" fill="#d7dce5" font-family="Arial,sans-serif" font-size="16">newton_secant / task 3 — captured run / part 3</text>
+<text x="34" y="82" fill="#7fc5ff" font-family="monospace" font-size="17">$ python report.py</text>
+<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">==================================================</text>
+<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">ЗАДАЧА 3</text>
+<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">==================================================</text>
+<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">k = 0.5:</text>
+<text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Ньютон: 1.02986653 (6 итер.)</text>
+<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Секущие: 1.02986653 (5 итер.)</text>
+<text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Бисекция: 1.02986653 (35 итер.)</text>
+<text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="328" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Зависимость от k:</text>
+<text x="34" y="355" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">k = 0.5: корень = 1.029867, итераций = 6</text>
+<text x="34" y="382" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">k = 1: корень = 0.739085, итераций = 6</text>
+<text x="34" y="409" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">k = 2: корень = 0.450184, итераций = 5</text>
+<text x="34" y="436" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">k = 5: корень = 0.196164, итераций = 4</text>
+<text x="34" y="463" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="490" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Зависимость от точности (k=0.5):</text>
+<text x="34" y="517" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">eps = 1e-04: итераций = 5, ошибка = 0.0e+00</text>
+<text x="34" y="544" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">eps = 1e-08: итераций = 6, ошибка = 0.0e+00</text>
+<text x="34" y="571" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">eps = 1e-12: итераций = 6, ошибка = 0.0e+00</text>
+<text x="34" y="598" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Вывод: увеличение k уменьшает корень. Квадратичная сходимость подтверждена.</text>
+<text x="34" y="613" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 0</text>
+</svg>

@@ -59,3 +59,36 @@
 
 ![plot_01](screens/plot_01.png)
 
+
+
+## Скриншоты реального запуска
+
+![Captured execution: task 1](screens/run_01.svg)
+
+![Captured execution: task 2](screens/run_02.svg)
+
+![Captured execution: task 3](screens/run_03.svg)
+
+![Captured execution: task 4](screens/run_04.svg)
+
+![Captured execution: task 5](screens/run_05.svg)
+
+![Captured execution: task 6](screens/run_06.svg)
+
+![Captured execution: task 7](screens/run_07.svg)
+
+![Captured execution: task 8](screens/run_08.svg)
+
+![Captured execution: task 9](screens/run_09.svg)
+
+![Captured execution: task 10](screens/run_10.svg)
+
+![Captured execution: task 11](screens/run_11.svg)
+
+![Captured execution: task 12](screens/run_12.svg)
+
+![Captured execution: task 13](screens/run_13.svg)
+
+![Captured execution: task 14](screens/run_14.svg)
+
+![Captured execution: task 15](screens/run_15.svg)

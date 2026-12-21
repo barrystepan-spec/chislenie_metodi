@@ -81,3 +81,12 @@
 
 ![console_02](screens/console_02.png)
 
+
+
+## Скриншоты реального запуска
+
+![Captured execution: task 1](screens/run_01.svg)
+
+![Captured execution: task 31](screens/run_02.svg)
+
+![Captured execution: task 61](screens/run_03.svg)

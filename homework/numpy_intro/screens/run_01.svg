@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="928" viewBox="0 0 1500 928">
+<rect width="1500" height="928" rx="14" fill="#171a21"/>
+<rect width="1500" height="48" rx="14" fill="#292e39"/>
+<circle cx="25" cy="24" r="7" fill="#ed6a5e"/><circle cx="49" cy="24" r="7" fill="#f4bf4f"/><circle cx="73" cy="24" r="7" fill="#61c554"/>
+<text x="102" y="31" fill="#d7dce5" font-family="Arial,sans-serif" font-size="16">numpy_intro / task 1 — captured run / part 1</text>
+<text x="34" y="82" fill="#7fc5ff" font-family="monospace" font-size="17">$ python report.py</text>
+<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">=== 1 ===</text>
+<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">(3, 4, 5) 3 60 int64 (160, 40, 8) True</text>
+<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">=== 2 ===</text>
+<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">[0.5 1.  1.5 2. ] float64</text>
+<text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">[0 1 1 2] int64</text>
+<text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">int64</text>
+<text x="34" y="328" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">[-128 -127 -126] int8</text>
+<text x="34" y="355" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="382" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">=== 3 ===</text>
+<text x="34" y="409" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">float32 error: 1.4901161138336505e-09 1.49011611383365050187e-09</text>
+<text x="34" y="436" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">float64 error: 0.0 0.00000000000000000000e+00</text>
+<text x="34" y="463" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Ошибка float64 настолько мала, что равна 0 при данном вычислении. Ошибка float32: 1.4901161138336505e-09</text>
+<text x="34" y="490" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="517" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">=== 4 ===</text>
+<text x="34" y="544" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">float64 48</text>
+<text x="34" y="571" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">float32 24</text>
+<text x="34" y="598" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">int16 12</text>
+<text x="34" y="625" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">uint8 6</text>
+<text x="34" y="652" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">4000000</text>
+<text x="34" y="679" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="706" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">=== 5 ===</text>
+<text x="34" y="733" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">(4, 6) True</text>
+<text x="34" y="760" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">(2, 3, 4) True</text>
+<text x="34" y="787" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">(2, 2, 6) True</text>
+<text x="34" y="814" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">(24,) True</text>
+<text x="34" y="841" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
+<text x="34" y="868" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">=== 6 ===</text>
+<text x="34" y="895" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">True True</text>
+<text x="34" y="910" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 0</text>
+</svg>

@@ -145,3 +145,12 @@
 
 ![plot_03](screens/plot_03.png)
 
+
+
+## Скриншоты реального запуска
+
+![Captured execution: task 1](screens/run_01.svg)
+
+![Captured execution: task 2](screens/run_02.svg)
+
+![Captured execution: task 3](screens/run_03.svg)
