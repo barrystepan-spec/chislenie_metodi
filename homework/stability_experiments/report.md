@@ -59,8 +59,6 @@
 
 ![plot_01](screens/plot_01.png)
 
-
-
 ## Скриншоты реального запуска
 
 ![Captured execution: task 1](screens/run_01.svg)

@@ -9,9 +9,9 @@
 <text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">============================================================</text>
 <text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Размер (n)   | Цикл (мс)    | NumPy (мс)   | Ускорение </text>
 <text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">------------------------------------------------------------</text>
-<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">100000       | 9.0          | 0.0          | 367.7     x</text>
-<text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">1000000      | 53.4         | 0.2          | 248.4     x</text>
-<text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">10000000     | 537.9        | 2.4          | 226.8     x</text>
+<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">100000       | 4.6          | 0.0          | 213.0     x</text>
+<text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">1000000      | 42.1         | 0.3          | 152.9     x</text>
+<text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">10000000     | 421.1        | 2.7          | 153.6     x</text>
 <text x="34" y="328" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Вывод: NumPy быстрее в сотни раз благодаря C и SIMD.</text>
 <text x="34" y="343" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 0</text>
 </svg>

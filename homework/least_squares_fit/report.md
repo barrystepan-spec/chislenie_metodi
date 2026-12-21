@@ -163,8 +163,6 @@ R² = 0.9926, RMSE = 0.9454. RMSE близок к заданному σ = 1.0, �
 
 ![plot_04](screens/plot_04.png)
 
-
-
 ## Скриншоты реального запуска
 
 ![Captured execution: task 1](screens/run_01.svg)

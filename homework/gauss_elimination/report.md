@@ -50,8 +50,6 @@
 
 ![console_04](screens/console_04.png)
 
-
-
 ## Скриншоты реального запуска
 
 ![Captured execution: task 1](screens/run_01.svg)
