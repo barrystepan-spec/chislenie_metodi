@@ -31,5 +31,3 @@
 ## Скриншоты реального запуска
 
 ![Captured execution: task 1](screens/run_01.svg)
-
-![Captured execution: task 31](screens/run_02.svg)

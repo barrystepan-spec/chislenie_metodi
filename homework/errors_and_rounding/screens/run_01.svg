@@ -1,16 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="334" viewBox="0 0 1500 334">
-<rect width="1500" height="334" rx="14" fill="#171a21"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="226" viewBox="0 0 1500 226">
+<rect width="1500" height="226" rx="14" fill="#171a21"/>
 <rect width="1500" height="48" rx="14" fill="#292e39"/>
 <circle cx="25" cy="24" r="7" fill="#ed6a5e"/><circle cx="49" cy="24" r="7" fill="#f4bf4f"/><circle cx="73" cy="24" r="7" fill="#61c554"/>
 <text x="102" y="31" fill="#d7dce5" font-family="Arial,sans-serif" font-size="16">errors_and_rounding / task 1 — captured run / part 1</text>
 <text x="34" y="82" fill="#7fc5ff" font-family="monospace" font-size="17">$ python report.py</text>
-<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Задача 1.</text>
-<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">x        | x*         | Δx           | δx (%)      </text>
-<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">--------------------------------------------------</text>
-<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">3.14     | 3.14159    | 0.00159      | 0.05070     </text>
-<text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">2.718    | 2.71828    | 0.00028      | 0.01037     </text>
-<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">9.8      | 9.81000    | 0.01000      | 0.10194     </text>
-<text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">0.333    | 0.33333    | 0.00033      | 0.10000     </text>
-<text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Вывод: Порядок по Δx и δx не совпадает. Абсолютная погрешность зависит от масштаба числа, а относительная показывает долю ошибки.</text>
-<text x="34" y="316" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 0</text>
+<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">  File &quot;&lt;string&gt;&quot;, line 10</text>
+<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">    plt.figure(number).savefig(p / (\&quot;plot_%02d.png\&quot; % n), dpi=150, bbox_inches=\&quot;tight\&quot;)</text>
+<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">                                     ^</text>
+<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">SyntaxError: unexpected character after line continuation character</text>
+<text x="34" y="208" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 1</text>
 </svg>

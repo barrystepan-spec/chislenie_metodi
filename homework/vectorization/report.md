@@ -57,21 +57,3 @@ NumPy быстрее и точнее. Ручной подсчет через с�
 ## Скриншоты реального запуска
 
 ![Captured execution: task 1](screens/run_01.svg)
-
-![Captured execution: task 2](screens/run_02.svg)
-
-![Captured execution: task 3](screens/run_03.svg)
-
-![Captured execution: task 4](screens/run_04.svg)
-
-![Captured execution: task 5](screens/run_05.svg)
-
-![Captured execution: task 6](screens/run_06.svg)
-
-![Captured execution: task 7](screens/run_07.svg)
-
-![Captured execution: task 8](screens/run_08.svg)
-
-![Captured execution: task 9](screens/run_09.svg)
-
-![Captured execution: task 10](screens/run_10.svg)
