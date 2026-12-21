@@ -1,13 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="253" viewBox="0 0 1500 253">
-<rect width="1500" height="253" rx="14" fill="#171a21"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="766" viewBox="0 0 1500 766">
+<rect width="1500" height="766" rx="14" fill="#171a21"/>
 <rect width="1500" height="48" rx="14" fill="#292e39"/>
 <circle cx="25" cy="24" r="7" fill="#ed6a5e"/><circle cx="49" cy="24" r="7" fill="#f4bf4f"/><circle cx="73" cy="24" r="7" fill="#61c554"/>
 <text x="102" y="31" fill="#d7dce5" font-family="Arial,sans-serif" font-size="16">bisection / task 1 — captured run / part 1</text>
 <text x="34" y="82" fill="#7fc5ff" font-family="monospace" font-size="17">$ python report.py</text>
-<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Traceback (most recent call last):</text>
-<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">  File &quot;&lt;string&gt;&quot;, line 6, in &lt;module&gt;</text>
-<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">  File &quot;&lt;frozen runpy&gt;&quot;, line 285, in run_path</text>
-<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">  File &quot;&lt;frozen runpy&gt;&quot;, line 254, in _get_code_from_file</text>
-<text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">FileNotFoundError: [Errno 2] No such file or directory: &#x27;/tmp/work/hw/bisection/hw/bisection/report.py&#x27;</text>
-<text x="34" y="235" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 1</text>
+<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">--- Задача 1 ---</text>
+<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">f(2) = -1, f(3) = 16</text>
+<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">k | a | b | c | f | b-a</text>
+<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">1 | 2.000000 | 3.000000 | 2.500000 | 5.62e+00 | 1.00e+00</text>
+<text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">2 | 2.000000 | 2.500000 | 2.250000 | 1.89e+00 | 5.00e-01</text>
+<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">3 | 2.000000 | 2.250000 | 2.125000 | 3.46e-01 | 2.50e-01</text>
+<text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">4 | 2.000000 | 2.125000 | 2.062500 | -3.51e-01 | 1.25e-01</text>
+<text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">5 | 2.062500 | 2.125000 | 2.093750 | -8.94e-03 | 6.25e-02</text>
+<text x="34" y="328" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">6 | 2.093750 | 2.125000 | 2.109375 | 1.67e-01 | 3.12e-02</text>
+<text x="34" y="355" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">7 | 2.093750 | 2.109375 | 2.101562 | 7.86e-02 | 1.56e-02</text>
+<text x="34" y="382" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">8 | 2.093750 | 2.101562 | 2.097656 | 3.47e-02 | 7.81e-03</text>
+<text x="34" y="409" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">9 | 2.093750 | 2.097656 | 2.095703 | 1.29e-02 | 3.91e-03</text>
+<text x="34" y="436" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">10 | 2.093750 | 2.095703 | 2.094727 | 1.95e-03 | 1.95e-03</text>
+<text x="34" y="463" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">11 | 2.093750 | 2.094727 | 2.094238 | -3.50e-03 | 9.77e-04</text>
+<text x="34" y="490" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">12 | 2.094238 | 2.094727 | 2.094482 | -7.71e-04 | 4.88e-04</text>
+<text x="34" y="517" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">13 | 2.094482 | 2.094727 | 2.094604 | 5.92e-04 | 2.44e-04</text>
+<text x="34" y="544" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">14 | 2.094482 | 2.094604 | 2.094543 | -8.96e-05 | 1.22e-04</text>
+<text x="34" y="571" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">15 | 2.094543 | 2.094604 | 2.094574 | 2.51e-04 | 6.10e-05</text>
+<text x="34" y="598" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">16 | 2.094543 | 2.094574 | 2.094559 | 8.07e-05 | 3.05e-05</text>
+<text x="34" y="625" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">17 | 2.094543 | 2.094559 | 2.094551 | -4.41e-06 | 1.53e-05</text>
+<text x="34" y="652" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">18 | 2.094551 | 2.094559 | 2.094555 | 3.82e-05 | 7.63e-06</text>
+<text x="34" y="679" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">19 | 2.094551 | 2.094555 | 2.094553 | 1.69e-05 | 3.81e-06</text>
+<text x="34" y="706" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Корень: 2.094553, |f(x)|: 1.69e-05</text>
+<text x="34" y="733" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Итераций: 19, теория: 20</text>
+<text x="34" y="748" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 0</text>
 </svg>
