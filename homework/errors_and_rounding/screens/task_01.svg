@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="355" viewBox="0 0 1600 355">
+<rect width="1600" height="355" rx="16" fill="#171a21"/>
+<rect x="0" y="0" width="1600" height="54" rx="16" fill="#292e39"/>
+<circle cx="28" cy="27" r="8" fill="#ed6a5e"/><circle cx="54" cy="27" r="8" fill="#f4bf4f"/><circle cx="80" cy="27" r="8" fill="#61c554"/>
+<text x="115" y="34" fill="#d7dce5" font-family="Arial,sans-serif" font-size="18">Python console — chislenie_metodi / errors_and_rounding</text>
+<text x="42" y="91" fill="#7fc5ff" font-family="monospace" font-size="20">&gt; python report.py</text>
+<text x="42" y="127" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Задача 1. Абсолютная и относительная погрешность</text>
+<text x="42" y="157" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">x        | x*         | Δx           | δx (%)</text>
+<text x="42" y="187" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">--------------------------------------------------</text>
+<text x="42" y="217" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">3.14     | 3.14159    | 0.00159      | 0.05070</text>
+<text x="42" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">2.718    | 2.71828    | 0.00028      | 0.01037</text>
+<text x="42" y="277" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">9.8      | 9.81000    | 0.01000      | 0.10194</text>
+<text x="42" y="307" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">0.333    | 0.33333    | 0.00033      | 0.10000</text>
+<text x="42" y="337" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Вывод: абсолютная погрешность зависит от масштаба, относительная — доля ошибки.</text>
+<text x="42" y="333" fill="#80c58c" font-family="monospace" font-size="15">Process finished with exit code 0</text>
+</svg>
