@@ -133,4 +133,4 @@ def run_task_15():
 if __name__ == "__main__":
     for i in range(1, 16):
         print(f"\n=== {i} ===")
-        globals()[f"task{i}"]()
+        globals()[f"run_task_{i:02d}"]()
