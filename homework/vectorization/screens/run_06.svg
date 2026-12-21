@@ -9,10 +9,10 @@
 <text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">============================================================</text>
 <text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Метод           | Время (мс)  </text>
 <text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">------------------------------</text>
-<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Цикл            | 226.7       </text>
+<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Цикл            | 226.8       </text>
 <text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">NumPy           | 2.7         </text>
 <text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17"></text>
-<text x="34" y="328" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Ускорение: 84.3x</text>
+<text x="34" y="328" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Ускорение: 83.0x</text>
 <text x="34" y="355" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Вывод: broadcasting (m - m.mean(axis=0)) работает в разы быстрее.</text>
 <text x="34" y="370" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 0</text>
 </svg>
