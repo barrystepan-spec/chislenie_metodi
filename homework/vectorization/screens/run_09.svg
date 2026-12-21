@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="253" viewBox="0 0 1500 253">
-<rect width="1500" height="253" rx="14" fill="#171a21"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="361" viewBox="0 0 1500 361">
+<rect width="1500" height="361" rx="14" fill="#171a21"/>
 <rect width="1500" height="48" rx="14" fill="#292e39"/>
 <circle cx="25" cy="24" r="7" fill="#ed6a5e"/><circle cx="49" cy="24" r="7" fill="#f4bf4f"/><circle cx="73" cy="24" r="7" fill="#61c554"/>
-<text x="102" y="31" fill="#d7dce5" font-family="Arial,sans-serif" font-size="16">vectorization / task 1 — captured run / part 1</text>
+<text x="102" y="31" fill="#d7dce5" font-family="Arial,sans-serif" font-size="16">vectorization / task 9 — captured run / part 9</text>
 <text x="34" y="82" fill="#7fc5ff" font-family="monospace" font-size="17">$ python report.py</text>
-<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Traceback (most recent call last):</text>
-<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">  File &quot;&lt;string&gt;&quot;, line 6, in &lt;module&gt;</text>
-<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">  File &quot;&lt;frozen runpy&gt;&quot;, line 285, in run_path</text>
-<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">  File &quot;&lt;frozen runpy&gt;&quot;, line 254, in _get_code_from_file</text>
-<text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">FileNotFoundError: [Errno 2] No such file or directory: &#x27;/tmp/work/hw/vectorization/hw/vectorization/report.py&#x27;</text>
-<text x="34" y="235" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 1</text>
+<text x="34" y="112" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">ЗАДАЧА 8. Фильтрация по порогу</text>
+<text x="34" y="139" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">============================================================</text>
+<text x="34" y="166" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Метод           | Время (мс)  </text>
+<text x="34" y="193" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">------------------------------</text>
+<text x="34" y="220" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Цикл            | 69.9        </text>
+<text x="34" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">NumPy           | 6.5         </text>
+<text x="34" y="274" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Ускорение: 10.7x</text>
+<text x="34" y="301" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">Вывод: Булева маска работает быстрее и экономнее по памяти.</text>
+<text x="34" y="328" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="17">============================================================</text>
+<text x="34" y="343" fill="#80c58c" font-family="monospace" font-size="14">Captured stdout/stderr from an actual execution; exit status 0</text>
 </svg>
