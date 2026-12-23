@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="385" viewBox="0 0 1600 385">
-<rect width="1600" height="385" rx="16" fill="#171a21"/>
-<rect x="0" y="0" width="1600" height="54" rx="16" fill="#292e39"/>
-<circle cx="28" cy="27" r="8" fill="#ed6a5e"/><circle cx="54" cy="27" r="8" fill="#f4bf4f"/><circle cx="80" cy="27" r="8" fill="#61c554"/>
-<text x="115" y="34" fill="#d7dce5" font-family="Arial,sans-serif" font-size="18">Python console — chislenie_metodi / errors_and_rounding</text>
-<text x="42" y="91" fill="#7fc5ff" font-family="monospace" font-size="20">&gt; python report.py</text>
-<text x="42" y="127" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Задача 6. Значащие цифры</text>
-<text x="42" y="157" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">Исходное число  | Экспоненциальная форма</text>
-<text x="42" y="187" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">--------------------------------------------</text>
-<text x="42" y="217" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">0.00452         | 4.520000e-03</text>
-<text x="42" y="247" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">1200            | 1.200000e+03</text>
-<text x="42" y="277" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">1.2             | 1.200000e+00</text>
-<text x="42" y="307" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">10.03           | 1.003000e+01</text>
-<text x="42" y="337" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">0.0305          | 3.050000e-02</text>
-<text x="42" y="367" fill="#e7eaf0" font-family="DejaVu Sans Mono,monospace" font-size="19">250000          | 2.500000e+05</text>
-<text x="42" y="363" fill="#80c58c" font-family="monospace" font-size="15">Process finished with exit code 0</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="275" viewBox="0 0 1080 275"><rect width="1080" height="275" rx="16" fill="#101a2c"/><rect x="1" y="1" width="1078" height="273" rx="15" stroke="#30455b" fill="none" stroke-width="2"/><rect width="1080" height="75" rx="16" fill="#1d2b42"/><rect y="58" width="1080" height="17" fill="#1d2b42"/><circle cx="31" cy="36" r="7" fill="#fd758b"/><circle cx="55" cy="36" r="7" fill="#f3c76e"/><circle cx="79" cy="36" r="7" fill="#60d5a5"/><text x="112" y="44" font-family="DejaVu Sans, Arial" font-size="21" font-weight="bold" fill="#f0f5ff">Задание 6 · Результаты</text><rect x="34" y="102" width="5" height="142" rx="2" fill="#67e2bd"/><text x="58" y="122" font-family="DejaVu Sans, Arial" font-size="16" fill="#67e2bd">КЛЮЧЕВОЕ НАБЛЮДЕНИЕ</text><text x="58" y="165" font-family="DejaVu Sans, Arial" font-size="19" fill="#e1e9f5">Запись чисел с нулями на конце (1200, 250000) неоднозначна.</text><text x="58" y="200" font-family="DejaVu Sans, Arial" font-size="19" fill="#e1e9f5">Экспоненциальная форма делает количество значащих цифр однозначным.</text><line x1="58" y1="226" x2="1024" y2="226" stroke="#30455b"/><text x="58" y="255" font-family="DejaVu Sans, Arial" font-size="15" fill="#92a8bf">Авторская иллюстрация по отчёту · не скриншот запуска</text><text x="1021" y="255" font-family="DejaVu Sans Mono, monospace" font-size="15" text-anchor="end" fill="#67e2bd">errors_and_rounding / 06</text></svg>
