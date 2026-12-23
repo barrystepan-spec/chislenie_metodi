@@ -2,22 +2,11 @@ import math
 import numpy as np
 import matplotlib.pyplot as plt
 
-x = np.linspace(0, 2, 500)
-y = np.exp(x) - 3 * x
-
-plt.plot(x, y)
-plt.axhline(0, color="black", linewidth = 1)
-plt.xlabel("x")
-plt.ylabel("f(x)")
-plt.title("График")
-plt.grid()
-plt.legend()
-plt.show()
 
 def f(x):
     return math.exp(x) - 3 * x
 
-intervals = [(0.5, 1), (1, 2)]
+intervals = [(0.6, 0.7), (1.5, 1.6)]
 
 print("1.")
 
@@ -62,3 +51,15 @@ print(f"Относительная погрешность: {rel_err:.6f}")
 
 print("\n4.")
 print("Чем шире изначальный интервал, тем больше интераций требуется для получения нужной точности. Метод устойчив при неприрывности функции и наличии смены знака на концах интервала")
+
+x = np.linspace(0, 2, 500)
+y = np.exp(x) - 3 * x
+
+plt.plot(x, y)
+plt.axhline(0, color="black", linewidth = 1)
+plt.xlabel("x")
+plt.ylabel("f(x)")
+plt.title("График")
+plt.grid()
+plt.legend()
+plt.show()
